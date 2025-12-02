@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Community Connect AI
 
 Community Connect AI is an AI-powered assistant designed for underserved communities.  
@@ -25,3 +26,6 @@ docker-compose up --build
 =======
 # GHCI-Repository
 >>>>>>> ffa0324f58c99dc4e516a014c50cb6d74e89dd05
+=======
+# GHCI-Hackathon
+>>>>>>> e170b33a03fa2455f9127eafeea021df8ea0e03f
