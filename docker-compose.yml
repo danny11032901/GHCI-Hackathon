@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+  api:
+    build: .
+    container_name: community-connect-api
+    env_file: .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    restart: always
+
+  admin:
+    build: ./admin-frontend
+    container_name: community-connect-admin
+    ports:
+      - "5173:5173"
+    restart: always

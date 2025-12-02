@@ -1,0 +1,17 @@
+.education-container {
+  background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+  border-radius: 18px;
+  padding: 40px;
+}
+
+.education-container h1 {
+  color: #1e3a8a;
+}
+
+.education-container button {
+  background: #3b82f6;
+}
+
+.education-container button:hover {
+  background: #1d4ed8;
+}
